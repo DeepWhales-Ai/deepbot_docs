@@ -72,7 +72,7 @@ const sidebars = {
     },
     {
       type: 'category',
-      label: 'Strategy Studio',
+      label: 'AutoPilot',
       collapsible: true,
       collapsed: true,
       items: [
