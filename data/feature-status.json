@@ -185,7 +185,7 @@
       "status": "shipped",
       "shipped_date": "2026-07-01",
       "date_label": "Live",
-      "summary": "Categorised notes stored verbatim with the category preserved. Ask for Hunt notes, get Hunt notes only.",
+      "summary": "Categorised notes stored verbatim with the category preserved. Ask for Strategy notes, get Strategy notes only.",
       "where": ["dale/memory"]
     },
     "auto_buy_expansion": {
