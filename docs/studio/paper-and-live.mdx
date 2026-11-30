@@ -2,7 +2,7 @@
 title: "Paper and live"
 sidebar_label: "Paper and live"
 sidebar_position: 3
-description: "Every hunt starts on paper, with simulated buys at live prices. On PRO, go live and the hunt buys with real money from your wallet."
+description: "Every strategy starts on paper, with simulated buys at live prices. On PRO, go live and the strategy buys with real money from your wallet."
 ---
 
 {/* Strategy Studio docs, Oct 23 2026. Source of truth: the Studio user guide in
@@ -17,27 +17,27 @@ import { ArticleSchema } from '@site/src/components/Schema.jsx';
 
 <ArticleSchema
   headline="Paper and live"
-  description="Every hunt starts on paper, with simulated buys at live prices. On PRO, go live and the hunt buys with real money from your wallet."
+  description="Every strategy starts on paper, with simulated buys at live prices. On PRO, go live and the strategy buys with real money from your wallet."
   slug="/studio/paper-and-live"
 />
 
 <PageHead
   eyebrow="AUTOPILOT"
-  lede={<>Every hunt starts on paper. On PRO, go live when you're ready.</>}
+  lede={<>Every strategy starts on paper. On PRO, go live when you're ready.</>}
 />
 
 <H2 id="paper">Paper testing</H2>
 <Para>
-  Paper trading uses simulated money at live prices. Your hunt follows the same rules as a
-  live hunt, but nothing real moves. Paper uses a fixed trade size per chain and can't show
+  Paper trading uses simulated money at live prices. Your strategy follows the same rules as a
+  live strategy, but nothing real moves. Paper uses a fixed trade size per chain and can't show
   real slippage, fees or a failed swap, so real results can differ.
 </Para>
 <KeyValueGrid items={[
-  { k: "Paper page", v: "Pick a hunt to see its paper state, trade size, open positions and closed trades with their result." },
-  { k: "Results page (PRO)", v: "Day, Week, Month or All, a win rate ring, return on closed trades and a By hunt table." },
+  { k: "Paper page", v: "Pick a strategy to see its paper state, trade size, open positions and closed trades with their result." },
+  { k: "Results page (PRO)", v: "Day, Week, Month or All, a win rate ring, return on closed trades and a By strategy table." },
   { k: "Close by hand", v: "On the Paper page, press Close at current price, then Yes, close." },
   { k: "Reset paper stats", v: "Start your paper totals fresh. Your trades stay, and real results don't change." },
-  { k: "Keep on paper", v: "Holds a hunt on paper. Release removes the hold." },
+  { k: "Keep on paper", v: "Holds a strategy on paper. Release removes the hold." },
 ]} />
 <Para>
   Only closed trades count towards your win rate and P&L.
@@ -45,19 +45,19 @@ import { ArticleSchema } from '@site/src/components/Schema.jsx';
 
 <H2 id="live">Going live with real money (PRO)</H2>
 <Para>
-  Live hunts buy on Ethereum, BNB Chain, Base, Solana and Robinhood Chain, up to your plan's live hunt limit
+  Live strategies buy on Ethereum, BNB Chain, Base, Solana and Robinhood Chain, up to your plan's live strategy limit
   per chain, shown in <DeepBot /> Autopilot. Where live
   trading isn't open yet, the button reads <strong>Live trading opens soon</strong>.
 </Para>
 <H3>Before you go live</H3>
 <ul className="db-list">
-  <li>The hunt must be running. Resume or renew it first if it is paused or expired.</li>
+  <li>The strategy must be running. Resume or renew it first if it is paused or expired.</li>
   <li>You need a wallet and a buy size for that chain, set with Dale.</li>
-  <li>Watch the hunt on paper first.</li>
+  <li>Watch the strategy on paper first.</li>
 </ul>
 <H3>How to go live</H3>
 <ol className="db-list db-list--numbered">
-  <li>Open the hunt and find the <strong>Real money</strong> panel.</li>
+  <li>Open the strategy and find the <strong>Real money</strong> panel.</li>
   <li>Press <strong>Go live (real money)</strong>.</li>
   <li>Check the confirmation: amount per buy, slippage, wallet, the safety ratings it buys and the exit plan.</li>
   <li>Press <strong>Confirm and go live</strong>. The card turns lime and reads <strong>LIVE · real money</strong>.</li>
@@ -69,13 +69,13 @@ import { ArticleSchema } from '@site/src/components/Schema.jsx';
 
 <H2 id="safety">Safety on every live buy</H2>
 <Para>
-  Live hunts use the same trade safety gate as Dale. Tokens the scan marks malicious are
-  never bought. On Solana, hunts handle standard tokens and safe Token 2022 tokens, and
+  Live strategies use the same trade safety gate as Dale. Tokens the scan marks malicious are
+  never bought. On Solana, strategies handle standard tokens and safe Token 2022 tokens, and
   Token 2022 tokens with risky settings are always skipped.
 </Para>
 
 <H2 id="stop">Stop live</H2>
 <Para>
-  Press <strong>Stop live</strong> on the hunt page and confirm. Open positions keep their
-  exits and still sell automatically. The hunt keeps running on paper.
+  Press <strong>Stop live</strong> on the strategy page and confirm. Open positions keep their
+  exits and still sell automatically. The strategy keeps running on paper.
 </Para>
