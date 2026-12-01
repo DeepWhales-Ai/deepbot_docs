@@ -29,9 +29,10 @@
 - Sending: native asset or standard tokens on the EVM chains, native SOL or standard SPL on Solana. ENS and SNS resolve.
 - Prediction markets: Polymarket, Predict, Myriad, Limitless and Hyperliquid through AGG.market, a third party aggregator. Browse a category, take a position, hold it and close it in conversation. Funding is USDC on Polygon only, and any other asset or any other network can be permanently lost. Funds are held by the aggregator, not in the DeepBot wallet. DeepBot is not the venue and not a counterparty. Availability is per country and per venue. In the United Kingdom the available venues are Myriad, Limitless and Hyperliquid only. Search by market name is not supported, so you tell Dale a category. The venue resolves the market, not DeepBot, and a resolution cannot be appealed through DeepBot.
 
-## Strategy Studio
+## DeepBot Autopilot
 
-Strategy Studio, inside DeepBot LINK at trade.deepbot.pro/studio, builds hunts: automatic trading plans that watch every new token on one chain and buy when a token passes all of the user's filters, then sell on an exit plan (take profit levels, a stop loss and an optional trailing stop). Every hunt starts on paper, with simulated buys at live market prices. Hunts run on 5 chains: Ethereum, BSC, Base, Solana and Robinhood Chain. Live buying with real money is a PRO feature on Ethereum, BSC, Base and Solana; Robinhood Chain hunts run on paper for now. Free: up to 3 paper hunts across all chains, with filters read only, plus Leagues and competitions. PRO: 5 hunts per chain, editing, live buying, sharing and cloning hunts, Ask Dale inside Studio, Community and the Winners Room. Buy size, slippage and daily cap are set with Dale on Telegram. Paper results do not predict real results.
+<!-- AutoPilot rename alias, BOSS 2026-11-30: keeps the old name findable. Revisit 2026-12-30. -->
+DeepBot Autopilot (AutoPilot, formerly Strategy Studio), inside DeepBot LINK at trade.deepbot.pro/studio, builds hunts: automatic trading plans that watch every new token on one chain and buy when a token passes all of the user's filters, then sell on an exit plan (take profit levels, a stop loss and an optional trailing stop). Every hunt starts on paper, with simulated buys at live market prices. Hunts run on 5 chains: Ethereum, BSC, Base, Solana and Robinhood Chain. Live buying with real money is a PRO feature on Ethereum, BSC, Base, Solana and Robinhood Chain. Free: up to 3 paper hunts across all chains, with filters read only, plus Leagues and competitions. PRO: 5 hunts per chain, editing, live buying, sharing and cloning hunts, Ask Dale inside AutoPilot, Community and the Winners Room. Buy size, slippage and daily cap are set with Dale on Telegram. Paper results do not predict real results.
 
 ## Voice
 
@@ -62,7 +63,7 @@ $DEEPAI holders receive 40% of trading fees, plus 15% shares of team trading pro
 - Dale: /dale/overview, /dale/first-conversation, /dale/how-it-thinks, /dale/honesty, /dale/memory, /dale/multichain, /dale/conversational-trading, /dale/wallet-management, /dale/tools, /dale/trade-panel, /dale/safety, /dale/trade-safety-gate, /dale/specialist-routing, /dale/stop-loss-and-trailing, /dale/voice, /dale/autonomous, /dale/community-layer, /dale/response-modes, /dale/emergency-sell, /dale/genesis-cohort, /dale/screener, /dale/auto-buy, /dale/dca, /dale/solana-sends
 - Wallet: /wallet/overview
 - DeepBot LINK: /deepbot-link
-- Strategy Studio: /studio/overview, /studio/build-a-hunt, /studio/paper-and-live, /studio/manage-your-hunts, /studio/ask-dale, /studio/free-and-pro, /studio/community, /studio/deep-dive-saga, /studio/faq
+- DeepBot Autopilot: /studio/overview, /studio/build-a-hunt, /studio/paper-and-live, /studio/manage-your-hunts, /studio/ask-dale, /studio/free-and-pro, /studio/community, /studio/deep-dive-saga, /studio/faq
 - Prediction markets: /prediction-markets
 - Platform: /convergence, /platform/convergence, /platform/safety, /platform/multichain-stack, /platform/partnerships
 - The Brain: /brain/overview, /brain/layer-1-network, /brain/layer-2-routers, /brain/layer-3-safety, /brain/layer-4-rug, /brain/layer-5-convergence, /brain/layer-6-encoding

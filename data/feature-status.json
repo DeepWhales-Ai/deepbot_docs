@@ -205,11 +205,11 @@
       "where": ["dale/solana-sends"]
     },
     "dale_strategy_studio": {
-      "label": "Strategy Studio",
+      "label": "AutoPilot",
       "status": "shipped",
       "shipped_date": "2026-10-23",
       "date_label": "Live",
-      "summary": "Build a hunt in three questions. Watches new tokens 24/7 on five chains. Paper test free, go live on PRO.",
+      "summary": "Start AutoPilot in three questions. Watches new tokens 24/7 on five chains. Paper test free, go live on PRO.",
       "where": ["studio/overview", "dale/overview"]
     },
     "dale_shotgun_setup": {
