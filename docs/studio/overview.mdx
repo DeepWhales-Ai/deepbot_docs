@@ -1,8 +1,8 @@
 ---
-title: "DeepBot Autopilot"
+title: "DeepBot AutoPilot"
 sidebar_label: "AutoPilot"
 sidebar_position: 1
-description: "Build a hunt, an automatic trading plan that watches every new token on a chain, and watch it trade on paper before you risk any money."
+description: "Build a strategy, an automatic trading plan that watches every new token on a chain, and watch it trade on paper before you risk any money."
 ---
 
 {/* Strategy Studio docs, Oct 23 2026. Source of truth: the Studio user guide in
@@ -16,55 +16,55 @@ import DeepBot from '@site/src/components/DeepBot.jsx';
 import { ArticleSchema } from '@site/src/components/Schema.jsx';
 
 <ArticleSchema
-  headline="DeepBot Autopilot"
-  description="Build a hunt, an automatic trading plan that watches every new token on a chain, and watch it trade on paper before you risk any money."
+  headline="DeepBot AutoPilot"
+  description="Build a strategy, an automatic trading plan that watches every new token on a chain, and watch it trade on paper before you risk any money."
   slug="/studio/overview"
 />
 
 <PageHead
   eyebrow="AUTOPILOT"
-  lede={<>Build an automatic trading plan, which we call a <strong>hunt</strong>, and watch it trade before you risk any money.</>}
+  lede={<>Build an automatic trading plan, which we call a <strong>strategy</strong>, and watch it trade before you risk any money.</>}
 />
 
 <Para>
   AutoPilot lives inside <DeepBot /> LINK, at <a href="https://trade.deepbot.pro/studio" className="db-link" target="_blank" rel="noopener">trade.deepbot.pro/studio</a>.
 </Para>
 
-<H2 id="hunt">What a hunt does</H2>
+<H2 id="hunt">What a strategy does</H2>
 <Para>
-  A hunt watches every new token that launches on the chain you pick. When a token passes
+  A strategy watches every new token that launches on the chain you pick. When a token passes
   all of your rules (we call them <strong>filters</strong> or <strong>gates</strong>),
-  the hunt buys it. It then sells on your <strong>exit plan</strong>: your take profit
+  the strategy buys it. It then sells on your <strong>exit plan</strong>: your take profit
   levels, your stop loss and, if you add one, a trailing stop.
 </Para>
 
 <H2 id="three-steps">Three steps</H2>
 <KeyValueGrid items={[
   { k: "01 Build", v: "Set the rules: chain, filters, exits. Answer three questions, or set every filter yourself." },
-  { k: "02 Paper", v: "It trades on paper. Simulated buys, real market. Every new hunt starts here." },
-  { k: "03 Live (PRO)", v: "Go real, up to your plan's live hunt limit per chain, shown in AutoPilot." },
+  { k: "02 Paper", v: "It trades on paper. Simulated buys, real market. Every new strategy starts here." },
+  { k: "03 Live (PRO)", v: "Go real, up to your plan's live strategy limit per chain, shown in AutoPilot." },
 ]} />
 
 <H2 id="paper-live">Paper and live</H2>
 <Para>
   <strong>Paper</strong> means pretend money. Paper trades use live market prices, so you
-  can see how your hunt would have done, but nothing real is bought or sold.
+  can see how your strategy would have done, but nothing real is bought or sold.
 </Para>
 <Para>
-  <strong>Live</strong> means real money. When you go live with a hunt, it buys with real
+  <strong>Live</strong> means real money. When you go live with a strategy, it buys with real
   money from your wallet every time a token passes its filters. Live buying is on PRO, on
   Ethereum, BNB Chain, Base, Solana and Robinhood Chain.
 </Para>
 
 <H2 id="chains">Chains</H2>
 <Para>
-  AutoPilot runs hunts on 5 chains: Ethereum, BNB Chain, Base, Solana and Robinhood Chain.
-  One hunt watches one chain.
+  AutoPilot runs strategies on 5 chains: Ethereum, BNB Chain, Base, Solana and Robinhood Chain.
+  One strategy watches one chain.
 </Para>
 
 <H2 id="dale">Dale and AutoPilot work together</H2>
 <Para>
-  On PRO, ask Dale to build a hunt for you, explain why a hunt bought (or didn't), or
+  On PRO, ask Dale to build a strategy for you, explain why a strategy bought (or didn't), or
   suggest changes. Inside AutoPilot, Dale advises and you apply any change yourself. 
   <a href="/studio/ask-dale" className="db-link">Asking Dale →</a>
 </Para>
