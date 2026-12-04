@@ -10,7 +10,8 @@
 - Interfaces: Dale in Telegram, the DeepBot Wallet bot, and DeepBot LINK on the web. All share one account, one wallet and one memory.
 - Languages: Dale detects the language you write in and replies in it.
 - Network: Bobby, the intelligence layer, reaches over 2 million users across 33,000+ groups, with millions of alerts every month.
-- DeepBot PRO: $69 a month (5,300 Telegram Stars), or free for holders of 100,000+ $DEEPAI.
+- DeepBot PRO: $69 a month (5,300 Telegram Stars).
+- $DEEPAI is paused for The DeepBot Reset. Holdings were recorded on chain and carry over 1:1 to the new token at relaunch.
 
 ## Security model, and where it differs by surface
 
@@ -55,7 +56,7 @@ Style personalization is live on every tier. The deeper recall layer is Pro only
 
 ## Revenue sharing
 
-$DEEPAI holders receive 40% of trading fees, plus 15% shares of team trading profits, platform ad and trending revenue, and Pro subscription revenue from non holders. Paid in USDC. Minimum 100,000 $DEEPAI to be eligible, with a random snapshot and a seven day no sell condition.
+$DEEPAI holders receive 40% of trading fees, plus 15% shares of team trading profits, platform ad and trending revenue, and Pro subscription revenue from non holders. Paid in USDC. $DEEPAI is paused for The DeepBot Reset. Holdings were recorded on chain and carry over 1:1 to the new token at relaunch. Minimum 100,000 $DEEPAI to be eligible, with a random snapshot and a seven day no sell condition.
 
 ## Documentation map
 
