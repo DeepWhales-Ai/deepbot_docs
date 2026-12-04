@@ -212,8 +212,7 @@ export const UnifiedPoolFunnel = () => {
     { sym: '▣', name: 'Wallet', line: 'Trading fees' },
     { sym: '◧', name: 'LINK', line: 'Trading + ad inventory' },
     { sym: 'B', name: 'Bobby', line: 'Ads, trending, qualification' },
-    { sym: '◎', name: '$DEEPAI DEX', line: '1% of routed volume' },
-    { sym: '◑', name: 'PRO subs', line: '$69 / month from non holders' },
+    { sym: '◑', name: 'PRO subs', line: '$69 / month' },
     { sym: '◆', name: 'Team trading', line: '15% of realized profits' },
   ];
   return (
