@@ -28,22 +28,22 @@ import { ArticleSchema } from '@site/src/components/Schema.jsx';
 
 <H2 id="ways">Ways to start</H2>
 <KeyValueGrid items={[
-  { k: "Answer three questions", v: "Pick a chain, how much risk and how fast. DeepBot Autopilot sets every filter for you." },
+  { k: "Answer three questions", v: "Pick a chain, how much risk and how fast. DeepBot AutoPilot sets every filter for you." },
   { k: "Set every filter yourself", v: "Opens Advanced mode, with market cap, liquidity, tax, holders and a full exit ladder." },
-  { k: "Clone a shared hunt (PRO)", v: "Start from a hunt another trader shared in Community." },
+  { k: "Copy a shared strategy (PRO)", v: "Start from a strategy another trader shared in Community." },
   { k: "Ask Dale to build one (PRO)", v: "Describe what you want and Dale drafts it." },
 ]} />
 
 <Para>
   On the right of the builder sits your <strong>ticket</strong>, a live summary of what the
-  hunt <strong>Buys when</strong>, what it <strong>Sells</strong>, and its name. When you
-  are happy, press <strong>Save and start paper</strong>. Every new hunt starts on paper.
+  strategy <strong>Buys when</strong>, what it <strong>Sells</strong>, and its name. When you
+  are happy, press <strong>Save and start paper</strong>. Every new strategy starts on paper.
 </Para>
 
 <H2 id="guided">Guided mode: three questions</H2>
 <H3>01 Which chain?</H3>
 <Para>
-  Ethereum, BNB Chain, Base, Solana or Robinhood Chain. Your hunt watches every new launch
+  Ethereum, BNB Chain, Base, Solana or Robinhood Chain. Your strategy watches every new launch
   on that chain.
 </Para>
 
@@ -78,11 +78,11 @@ import { ArticleSchema } from '@site/src/components/Schema.jsx';
 
 <H2 id="advanced">Advanced mode: entry gates</H2>
 <Para>
-  A token must pass <strong>every</strong> gate before your hunt buys it.
+  A token must pass <strong>every</strong> gate before your strategy buys it.
 </Para>
 <KeyValueGrid items={[
   { k: "Buy window", v: "How soon after launch it can buy, up to 30 days. On Ethereum, BNB Chain and Base the shortest choice is 10 minutes." },
-  { k: "Safety rating", v: "What the Blockaid token scan says. New hunts allow Benign only. Tokens marked malicious are never bought." },
+  { k: "Safety rating", v: "What the Blockaid token scan says. New strategies allow Benign only. Tokens marked malicious are never bought." },
   { k: "Market cap", v: "How big the token is when you buy. Set a minimum and a maximum." },
   { k: "Min. liquidity", v: "Money in the pool, so you can get out." },
   { k: "Min. holders", v: "Wallets already in. Set it to Any for no minimum." },
@@ -110,6 +110,6 @@ import { ArticleSchema } from '@site/src/components/Schema.jsx';
 <H2 id="quiet">Tight settings can mean no buys for hours</H2>
 <Para>
   Every gate removes tokens. A very short buy window with high liquidity, many holders and
-  a high convergence score can mean nothing matches for hours, or even days. If a hunt is
+  a high convergence score can mean nothing matches for hours, or even days. If a strategy is
   quiet, loosen one gate at a time, starting with the buy window or the convergence score.
 </Para>
